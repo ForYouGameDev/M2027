@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Missu" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">#DCEAFA</item>
+        <item name="android:navigationBarColor">#E9E9FB</item>
+    </style>
+</resources>
