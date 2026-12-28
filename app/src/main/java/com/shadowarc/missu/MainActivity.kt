@@ -13,7 +13,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material3.MaterialTheme
 import androidx.core.content.ContextCompat
-import com.shadowarc.missu.core.Setup
+import com.shadowarc.missu.Setup
 import com.shadowarc.missu.ui.MissuScreen
 
 class MainActivity : ComponentActivity() {

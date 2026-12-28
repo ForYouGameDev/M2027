@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.sp
 import com.shadowarc.missu.Brain
 import com.shadowarc.missu.core.FitLevel
 import com.shadowarc.missu.core.Models
-import com.shadowarc.missu.core.Setup
+import com.shadowarc.missu.Setup
 import com.shadowarc.missu.llm.LlmEngine
 import kotlinx.coroutines.delay
 
