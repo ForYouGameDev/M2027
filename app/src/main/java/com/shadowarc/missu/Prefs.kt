@@ -13,4 +13,6 @@ class Prefs(ctx: Context) {
     var devanagari: Boolean get() = sp.getBoolean("devanagari", true); set(v) { sp.edit().putBoolean("devanagari", v).apply() }
     var idleUnloadMin: Int get() = sp.getInt("idle_min", 10); set(v) { sp.edit().putInt("idle_min", v).apply() }
     var speakReplies: Boolean get() = sp.getBoolean("speak", true); set(v) { sp.edit().putBoolean("speak", v).apply() }
+    /** User ne setup checklist band kar di / complete maan li */
+    var setupDone: Boolean get() = sp.getBoolean("setup_done", false); set(v) { sp.edit().putBoolean("setup_done", v).apply() }
 }

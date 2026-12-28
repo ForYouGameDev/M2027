@@ -24,10 +24,11 @@ voice in/out, animated face with expressions, and phone control (open apps, YouT
    Note: Google Play restricts AccessibilityService apps; for personal install the APK is the simple route.
 
 ## First run on the phone
-1. Open Missu → **Models** → download *Qwen3.5-2B* (≈1.3 GB, recommended for 8 GB) or the 0.8B for speed.
-2. Tap **phone control OFF** → Accessibility → Missu → ON (needed to read screen / tap).
-3. Settings → Text-to-speech → Google → install Hindi voice data (offline voice); Google app → Offline speech → Hindi (offline mic).
-4. Say: "youtube par tum hi ho laga", "neeche scroll karo", "screen padho", "aaj ki date kya hai".
+1. Open Missu → **⚙️ Setup** chip (first launch auto-opens if something is missing). Har requirement ka status dikhega; **Install / Permission / Settings** dabao — mic, Hindi TTS, offline STT, Accessibility, model — system screen khul jayegi.
+2. **Models** → download *Qwen3.5-2B* (≈1.3 GB, recommended for 8 GB) or the 0.8B for speed (Setup se bhi Models khul sakte hain).
+3. Phone control: Setup → Accessibility, ya chip **phone control OFF** → Missu ko Accessibility me ON.
+4. Hindi voice: Setup → Hindi voice install (Google TTS voice data). Offline sunna: Google app → Offline speech → Hindi.
+5. Say: "youtube par tum hi ho laga", "neeche scroll karo", "screen padho", "aaj ki date kya hai".
 
 ## RAM note
 "8 GB extended RAM" is swap on storage — slow. Missu counts only physical RAM when it rates models (✅/⚠/❌) and picks the context size.
